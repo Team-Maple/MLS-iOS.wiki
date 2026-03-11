@@ -3,5 +3,5 @@
 [2026.03.11](https://github.com/Team-Maple/MLS-iOS/wiki/2026.03.11-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ### 📕 자료실
-[모듈화 구조 조사 - 준영]()
-[모듈화 구조 조사 - 진훈]()
+[모듈화 구조 조사 - 준영](https://github.com/Team-Maple/MLS-iOS/wiki/2026.03.11-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+[모듈화 구조 조사 - 진훈](https://github.com/Team-Maple/MLS-iOS/wiki/2026.03.11-%ED%9A%8C%EC%9D%98%EB%A1%9D)
