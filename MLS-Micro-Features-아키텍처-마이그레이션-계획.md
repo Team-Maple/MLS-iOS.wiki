@@ -113,7 +113,7 @@ Shared/MLSRepository/
 - Feature 독립 빌드 불가능
 - **Micro Features의 핵심 목표 달성 불가**
 
-**결론**: Feature 독립성을 포기해야 하므로 **거부**했습니다.
+**결론**: Feature 독립성을 포기해야 하므로 다른 방향을 검토했습니다.
 
 ---
 
@@ -168,11 +168,11 @@ DictionaryFeature/Domain/
 - Interface는 가벼움 (Protocol만)
 - 확장 시 Kit 활용 가능
 
-**여기서 중요한 질문이 제기되었습니다.**
+**여기서 다시 한 번 고민이 생겼습니다.**
 
 ---
 
-### 2.3 Shared Domain의 모순 발견 (핵심 통찰)
+### 2.3 Shared Domain의 모순 발견
 
 **질문**:
 > "그런데 이러면 결국 MLSRepositoryInterface가 공용 도메인이 되는 거 아닌가?"
@@ -221,7 +221,7 @@ Domain → Shared/MLSRepositoryInterface 의존
 - Feature 독립 빌드 여전히 불가능
 - **Micro Features의 "완전한 독립" 목표와 충돌**
 
-**결론**: Protocol 공유는 곧 Domain 의존성 생성이므로 **거부**했습니다.
+**결론**: Protocol 공유는 곧 Domain 의존성 생성이므로 문제가 있다고 판단하였습니다.
 
 ---
 
