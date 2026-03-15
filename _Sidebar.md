@@ -2,10 +2,9 @@
 
 ## 📗 회의록
 <details>
-<summary><h3>2026.03</h3></summary>
-
-- [📗 회의록](https://github.com/Team-Maple/MLS-iOS/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
-
+<summary>2026.03</summary>
+- [26.03.11-일감 관리 방식 결정](https://github.com/Team-Maple/MLS-iOS/wiki/2026.03.11-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [26.03.15-MicroFeatures 마이그레이션 의사 결정](https://github.com/Team-Maple/MLS-iOS/wiki/2026.03.15-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 </details>
 
