@@ -1,6 +1,7 @@
 - [📗 회의록](https://github.com/Team-Maple/MLS-iOS/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ## 📗 회의록
+- [회의록 작성 가이드](https://github.com/Team-Maple/MLS-iOS/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
 <details>
 <summary>2026.03</summary>
 
