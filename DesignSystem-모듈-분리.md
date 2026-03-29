@@ -1,10 +1,10 @@
 1. 모듈 구조 설계
-MLSDesignSystem
--Soureces
---MLSDesignSystem
----components
----Resources
----SharedViews
+MLSDesignSystem<br>
+-Soureces<br>
+--MLSDesignSystem<br>
+---components<br>
+---Resources<br>
+---SharedViews<br>
 ---Utills
 
 2. 공용 사용뷰 이전
