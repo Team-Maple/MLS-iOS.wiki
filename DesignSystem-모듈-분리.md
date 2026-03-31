@@ -2,10 +2,10 @@
 MLSDesignSystem<br>
 -Soureces<br>
 --MLSDesignSystem<br>
----components<br>
----Resources<br>
----SharedViews<br>
----Utills
+---components - 최소 단위 UI<br>
+---Resources - asset / 컬러 / 폰트 <br>
+---SharedViews - 여러 컴포넌트 조합 UI<br>
+---Utills - 헬퍼
 
 2. 공용 사용뷰 이전
 기존 Base모듈의 SharedViews를 전부 이전
