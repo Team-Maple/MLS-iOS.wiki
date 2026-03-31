@@ -1,33 +1,89 @@
-1. 모듈 구조 설계<br>
-MLSDesignSystem<br>
--Soureces<br>
---MLSDesignSystem<br>
----components - 최소 단위 UI<br>
----Resources - asset / 컬러 / 폰트 <br>
----SharedViews - 여러 컴포넌트 조합 UI<br>
----Utills - 헬퍼
+1. 모듈 구조 설계
 
-2. 공용 사용뷰 이전
-기존 Base모듈의 SharedViews를 전부 이전
-Components와는 성격이 다른데 UI에만 관련되어있으므로 designSystem에 위치시켰는데 이게 맞나?
-그렇다면 이 프로젝트의 모든 View들은 다 DesignSystem에 위치시키는게 맞나?
+DesignSystem은 Presentation 레이어에서 사용되는 UI 요소들을 한 곳에서 관리하기 위한 모듈로 구성했습니다.
 
-3. 포함 기능
-Presentation에서 사용될 모든 UI 컴포넌트 (기존 디자인 컴포넌트 + 공통 사용 뷰들)
-폰트나 이미지 관련 리소스들
-폰트나 이미지를 쉽게 불러와서 사용할 수 있는 Utill들
-기타 UI 구성에 필요한 extension들
+```
+MLSDesignSystem
+ └─ Sources
+    └─ MLSDesignSystem
+       ├─ Components   : 최소 단위 UI 컴포넌트
+       ├─ Layouts      : 여러 컴포넌트를 조합한 공통 View
+       ├─ Resources    : Asset / Font / Image 등 리소스
+       └─ Utils        : UI 사용을 돕는 Helper 및 Extension
+```
 
-4. 의존성 분리
-UI에 관련된 모든 요소를 가진 모듈로서 presentation 모듈만 해당 디자인모듈에 의존성있음
-다만 기존 base 모듈의 책임 분리 여부에 따라 presenation + base 모듈이 디자인 모듈에 의존성이 있는 방향으로 수정될 수도 있음
+2. 공용 View 이전
+
+기존 Base 모듈에 위치하던 SharedViews를 DesignSystem으로 이전했습니다.
+
+이전 이유:
+	•	UI 요소이면서 여러 Feature에서 재사용됨
+	•	Presentation 레이어에서 공통으로 사용됨
+	•	디자인 시스템의 일부로 관리하는 것이 일관성 있음
+
+다만 다음과 같은 고민이 있습니다:
+	•	Components와 달리 특정 기능 성격이 있는 View도 포함되는 것이 적절한지
+	•	모든 공용 View를 DesignSystem에 포함시키는 것이 맞는지
+	•	DesignSystem과 별도의 Base 모듈이 필요한지
+
+
+3. 포함 기능 범위
+
+현재 DesignSystem에 포함되는 요소는 다음과 같습니다.
+	•	Presentation에서 사용되는 UI 컴포넌트
+	•	공통으로 사용되는 Layout View
+	•	폰트 / 이미지 리소스
+	•	리소스 접근 Helper (FontManager, Asset Helper)
+	•	UI 구성 관련 Extension (UIColor, UIFont 등)
+
+즉, Presentation 레이어의 UI 구성에 필요한 모든 요소를 포함하도록 구성했습니다.
+
+4. 의존성 방향
+
+현재 의존성 방향은 다음과 같습니다. 
+
+Presentation → DesignSystem
+
+DesignSystem은 UI 요소만 포함하고 있으며,
+Presentation 모듈만 해당 모듈에 의존하도록 구성했습니다.
+
+다만 Base 모듈 책임 분리에 따라 다음과 같은 구조도 고려 중입니다.
+
+Presentation → Base → DesignSystem
 
 5. 기존 코드 수정 사항
-패키지형태로 분리되면서 asset에서 이미지를 불러올때 .이미지이름 이나 파일 이름으로 직접 참조하는 UIImage타입은 사용이 불가능
--> 따라서 DesignSystemAsset.image 메소드를 module에서 사용할 수 있도록 수정
 
-6. 기존 Base 모듈의 책임 분리
-presentation에서 사용되는 모든 공통뷰를 DesignSystem에 포함시키는 것이 올바른 방향이 아니라면 Base 역할을 하는 모듈이 추가로 필요할 수 있음(DesignSystem과 Presentation의 중간다리 역할)
-만약 그렇게 된다면 추가로 Base 모듈에는 토스트나 커스텀 모달을 쉽게 사용할 수 있게해주는 팩토리들도 위치해야하나?
-그리고 Feature간 이동을 담당하는 coordinator도 여기에 위치?? 혹은 현재 구조(모듈 분리)에 맞게 Feature간 화면 이동 방법을 새롭게 정의해야하나?
-+ 기존 모든 Presentation의 컨트롤러들의 base가 되는 BaseViewController도 여기에 위치할 예정
+SPM 패키지로 분리되면서 Asset 접근 방식이 변경되었습니다.
+
+기존
+
+```
+UIImage.check
+UIImage(named: "check")
+```
+
+변경
+
+```
+DesignSystemAsset.image(.check)
+```
+
+SPM 모듈 내부 리소스 접근을 위해 Asset Helper를 추가하고
+기존 UIImage 직접 접근 코드를 수정했습니다.
+
+
+6. 기존 Base 모듈 책임 분리 관련 고민
+
+DesignSystem과 Presentation 사이 역할을 담당할 Base 모듈이
+추가로 필요할지 고민 중입니다.
+
+만약 Base 모듈을 유지한다면 다음 역할을 포함할 수 있을 것으로 생각됩니다.
+	•	BaseViewController
+	•	Toast / Modal Factory
+	•	공통 화면 구성 Helper
+	•	Feature 간 화면 이동 처리
+	•	Coordinator 위치
+
+또는 현재 모듈 분리 구조에 맞게
+Feature 간 이동 방식(Coordinator 구조)을 새롭게 정의해야 할지도
+추가 논의가 필요해 보입니다.
