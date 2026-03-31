@@ -1,4 +1,4 @@
-1. 모듈 구조 설계
+## 1. 모듈 구조 설계
 
 DesignSystem은 Presentation 레이어에서 사용되는 UI 요소들을 한 곳에서 관리하기 위한 모듈로 구성했습니다.
 
@@ -12,7 +12,7 @@ MLSDesignSystem
        └─ Utils        : UI 사용을 돕는 Helper 및 Extension
 ```
 
-2. 공용 View 이전
+## 2. 공용 View 이전
 
 기존 Base 모듈에 위치하던 SharedViews를 DesignSystem으로 이전했습니다.
 
@@ -27,7 +27,7 @@ MLSDesignSystem
 	•	DesignSystem과 별도의 Base 모듈이 필요한지
 
 
-3. 포함 기능 범위
+## 3. 포함 기능 범위
 
 현재 DesignSystem에 포함되는 요소는 다음과 같습니다.
 	•	Presentation에서 사용되는 UI 컴포넌트
@@ -38,7 +38,7 @@ MLSDesignSystem
 
 즉, Presentation 레이어의 UI 구성에 필요한 모든 요소를 포함하도록 구성했습니다.
 
-4. 의존성 방향
+## 4. 의존성 방향
 
 현재 의존성 방향은 다음과 같습니다. 
 
@@ -51,7 +51,7 @@ Presentation 모듈만 해당 모듈에 의존하도록 구성했습니다.
 
 Presentation → Base → DesignSystem
 
-5. 기존 코드 수정 사항
+## 5. 기존 코드 수정 사항
 
 SPM 패키지로 분리되면서 Asset 접근 방식이 변경되었습니다.
 
@@ -72,7 +72,7 @@ SPM 모듈 내부 리소스 접근을 위해 Asset Helper를 추가하고
 기존 UIImage 직접 접근 코드를 수정했습니다.
 
 
-6. 기존 Base 모듈 책임 분리 관련 고민
+## 6. 기존 Base 모듈 책임 분리 관련 고민
 
 DesignSystem과 Presentation 사이 역할을 담당할 Base 모듈이
 추가로 필요할지 고민 중입니다.
