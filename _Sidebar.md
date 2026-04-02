@@ -10,9 +10,7 @@
 <details>
 <summary>2026.04</summary>
 
-- [26.03.11-일감 관리 방식 결정](https://github.com/Team-Maple/MLS-iOS/wiki/2026.03.11-%ED%9A%8C%EC%9D%98%EB%A1%9D)  
-- [26.03.15-MicroFeatures 의사 결정](https://github.com/Team-Maple/MLS-iOS/wiki/2026.03.15-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [26.03.19-MicroFeatures 의사 결정](https://github.com/Team-Maple/MLS-iOS/wiki/2026.03.19-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [26.03.11-Core와 DesignSystem의 역할분리](https://github.com/Team-Maple/MLS-iOS/wiki/2026.04.02-%ED%9A%8C%EC%9D%98%EB%A1%9D)  
 </details>
 
 ## 📕 자료실
