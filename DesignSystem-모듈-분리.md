@@ -16,15 +16,15 @@ MLSDesignSystem
 
 기존 Base 모듈에 위치하던 SharedViews를 DesignSystem으로 이전했습니다.
 
-이전 이유:
-	•	UI 요소이면서 여러 Feature에서 재사용됨
-	•	Presentation 레이어에서 공통으로 사용됨
-	•	디자인 시스템의 일부로 관리하는 것이 일관성 있음
+이전 이유: <br>
+• UI 요소이면서 여러 Feature에서 재사용됨
+• Presentation 레이어에서 공통으로 사용됨
+• 디자인 시스템의 일부로 관리하는 것이 일관성 있음
 
-다만 다음과 같은 고민이 있습니다:
-	•	Components와 달리 특정 기능 성격이 있는 View도 포함되는 것이 적절한지
-	•	모든 공용 View를 DesignSystem에 포함시키는 것이 맞는지
-	•	DesignSystem과 별도의 Base 모듈이 필요한지
+다만 다음과 같은 고민이 있습니다: <br>
+• Components와 달리 특정 기능 성격이 있는 View도 포함되는 것이 적절한지
+• 모든 공용 View를 DesignSystem에 포함시키는 것이 맞는지
+• DesignSystem과 별도의 Base 모듈이 필요한지
 
 
 ## 3. 포함 기능 범위
