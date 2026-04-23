@@ -26,3 +26,6 @@
 * Reactor 중심 테스트 작성
 * 비즈니스 로직 단위 테스트 작성
 * UI 테스트는 제외
+
+----
+webViewController의 위치는 어디가 적절한가?? core에서 UI 관련 코드는 완전히 걷어내고 BaseFeature 모듈을 만들어야하는지 또 다시 고민..
