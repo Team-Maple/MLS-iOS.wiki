@@ -28,4 +28,6 @@
 * UI 테스트는 제외
 
 ----
-webViewController의 위치는 어디가 적절한가?? core에서 UI 관련 코드는 완전히 걷어내고 BaseFeature 모듈을 만들어야하는지 또 다시 고민..
+* webViewController의 위치는 어디가 적절한가?? core에서 UI 관련 코드는 완전히 걷어내고 BaseFeature 모듈을 만들어야하는지 또 다시 고민..
+* core의 명확한 역할정의 필요. CompositionalLayoutBuilder, CompositionalSectionBuilder, LayoutFactory이 현재는 DesignSystem에 위치하지만 core와 DesignSystem 사이의 의존방향에 따라 위치 달라질 수 있음.. BaseFeature가 생긴다면 더더욱 core / designSystem / feature 의존성 방향 정의 필요..
+* 
