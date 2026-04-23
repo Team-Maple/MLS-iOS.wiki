@@ -1,0 +1,28 @@
+1. 모듈 독립성 확보
+* Feature 간 직접 의존 제거
+* Interface 기반 의존 구조로 변경
+* Core / DesignSystem만 공통 의존
+
+2. 구조 재정의
+* Presentation 레이어 중심 구조 유지
+* 공통 비즈니스 로직은 MLSAppFeature로 위임
+
+3. Interface 모듈 분리
+* 외부에서 접근 가능한 Factory 정의
+* Feature 내부 구현 은닉
+* DIContainer는 Interface 기준으로 등록
+
+4. Testing
+* Interface 기반 Mock 객체 정의
+* Reactor / UseCase 테스트 지원
+* 테스트 코드 재사용성 확보
+
+5. Demo 앱
+* 별도 Example 앱 제거
+* Main App Target에서 Feature 확인
+* Mock은 App 레벨에서 주입
+
+6. 테스트
+* Reactor 중심 테스트 작성
+* 비즈니스 로직 단위 테스트 작성
+* UI 테스트는 제외
