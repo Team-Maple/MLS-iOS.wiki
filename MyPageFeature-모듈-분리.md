@@ -30,4 +30,4 @@
 ----
 * webViewController의 위치는 어디가 적절한가?? core에서 UI 관련 코드는 완전히 걷어내고 BaseFeature 모듈을 만들어야하는지 또 다시 고민..
 * core의 명확한 역할정의 필요. CompositionalLayoutBuilder, CompositionalSectionBuilder, LayoutFactory이 현재는 DesignSystem에 위치하지만 core와 DesignSystem 사이의 의존방향에 따라 위치 달라질 수 있음.. BaseFeature가 생긴다면 더더욱 core / designSystem / feature 의존성 방향 정의 필요..
-* 
+* 헷갈리는점 하나있음.. 만약 authRepo가 auth모듈과 myPage모듈에서 모두 사용된다면 authRepo의 인터페이스는 어디에 위치?(현재는 auth모듈에 위치) 해당 인터페이스를 각 모듈에서 접근하여 구현체를 구현한다고 가정하면 인터페이스가 점점 비대해지는 문제가 있지않나?? repo 단위를 더 나눠야하나??
