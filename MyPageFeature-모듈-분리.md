@@ -27,11 +27,11 @@
 * 비즈니스 로직 단위 테스트 작성
 * UI 테스트는 제외
 
-* UseCase 테스트
+### UseCase
 * CheckUseCaseTests.swift
 * AuthUseCaseTests.swift
 
-* Reactor 테스트
+### Reactor
 * MyPageMainReactorTests.swift
 * NotificationSettingReactorTests.swift
 * SetCharacterReactorTests.swift
@@ -39,7 +39,7 @@
 * PolicyReactorTests.swift
 * CustomerSupportReactorTests.swift
 
-* Repository
+### Repository
 * MyPageRepositoryTests.swift
 * AlarmRepositoryTests.swift
 
