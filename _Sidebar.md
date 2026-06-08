@@ -10,7 +10,7 @@
 <details>
 <summary>2026.04</summary>
 
-- [26.03.11-Core와 DesignSystem의 역할분리](https://github.com/Team-Maple/MLS-iOS/wiki/2026.04.02-%ED%9A%8C%EC%9D%98%EB%A1%9D)  
+- [26.04.02-Core와 DesignSystem의 역할분리](https://github.com/Team-Maple/MLS-iOS/wiki/2026.04.02-%ED%9A%8C%EC%9D%98%EB%A1%9D)  
 </details>
 
 <details>
