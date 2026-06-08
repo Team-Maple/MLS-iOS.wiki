@@ -16,7 +16,7 @@
 <details>
 <summary>2026.06</summary>
 
-- [26.06.06-모듈 분리 마무리] (https://github.com/Team-Maple/MLS-iOS/wiki/2026.06.06-%ED%9A%8C%EC%9D%98%EB%A1%9D/_edit)
+- [26.06.06-모듈 분리 마무리](https://github.com/Team-Maple/MLS-iOS/wiki/2026.06.06-%ED%9A%8C%EC%9D%98%EB%A1%9D/_edit)
 </details>
 
 ## 📕 자료실
